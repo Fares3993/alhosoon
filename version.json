@@ -1,8 +1,8 @@
 {
- "code": 42,
- "name": "5.26",
- "url": "https://raw.githubusercontent.com/Fares3993/alhosoon/main/alhosoon-42.apk",
- "notes": "تحديث مهم، لازم الكل ينزّله. علّم اللي حافظه بدرجته عشان وردك يطلع مظبوط. وفي الترتيب، اللي نقطهم زي بعض بقوا في نفس المركز.",
+ "code": 43,
+ "name": "5.27",
+ "url": "https://raw.githubusercontent.com/Fares3993/alhosoon/main/alhosoon-43.apk",
+ "notes": "تذكير ٥ مرات في اليوم لو الورد لسه ما خلصش. وأي حساب جديد بيبدأ بجولة في التطبيق.",
  "hist": [
   [
    5,
@@ -155,6 +155,10 @@
   [
    42,
    1798153373
+  ],
+  [
+   43,
+   1798248911
   ]
  ]
 }

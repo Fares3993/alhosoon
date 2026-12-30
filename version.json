@@ -1,8 +1,8 @@
 {
- "code": 43,
- "name": "5.27",
- "url": "https://raw.githubusercontent.com/Fares3993/alhosoon/main/alhosoon-43.apk",
- "notes": "تذكير ٥ مرات في اليوم لو الورد لسه ما خلصش. وأي حساب جديد بيبدأ بجولة في التطبيق.",
+ "code": 44,
+ "name": "5.28",
+ "url": "https://raw.githubusercontent.com/Fares3993/alhosoon/main/alhosoon-44.apk",
+ "notes": "التلاوة والاستماع بيقفوا عند آخر سورة أو علامة ربع الحزب لو قريبة، ولو مش قريبة عند آخر الصفحة على قد اللي اخترته.",
  "hist": [
   [
    5,
@@ -159,6 +159,10 @@
   [
    43,
    1798248911
+  ],
+  [
+   44,
+   1798623207
   ]
  ]
 }
